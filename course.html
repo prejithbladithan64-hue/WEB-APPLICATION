@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Courses</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #fd06a2;
+            color: #0b5bfd;
+        }
+
+        h1 {
+            text-align: center;
+            color: #336598;
+            margin-bottom: 30px;
+        }
+
+        .table-container {
+            display: flex;
+            justify-content: center;
+            overflow-x: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            max-width: 800px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #003366;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e8f0fe;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 40px;
+            text-decoration: none;
+            background-color: #003366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+            transition: background-color 0.2s ease;
+        }
+
+        .back-link:hover {
+            background-color: #0055aa;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Course List</h1>
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>Department</th>
+                <th>Course</th>
+                <th>Duration</th>
+            </tr>
+            <tr><td>CSE</td><td>B.Tech in Computer Science</td><td>4 Years</td></tr>
+            <tr><td>ECE</td><td>B.Tech in ECE</td><td>4 Years</td></tr>
+            <tr><td>MECH</td><td>B.Tech in Mechanical Engg</td><td>4 Years</td></tr>
+            <tr><td>CIVIL</td><td>B.Tech in Civil Engg</td><td>4 Years</td></tr>
+            <tr><td>AIDS</td><td>B.Tech in AI & DS</td><td>4 Years</td></tr>
+            <tr><td>EEE</td><td>B.Tech in EEE</td><td>4 Years</td></tr>
+        </table>
+    </div>
+
+    <a href="{{ url_for('index') }}" class="back-link">← Back to Home</a>
+
+</body>
+</html>
